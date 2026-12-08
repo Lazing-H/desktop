@@ -1,0 +1,16 @@
+# ===== 便携运行时（约 386MB，用 tools/setup_runtime.ps1 一键重装）=====
+runtime/
+py.zip
+get-pip.py
+
+# ===== Python 编译缓存 =====
+__pycache__/
+*.py[cod]
+*.pyo
+
+# ===== 运行时生成的状态文件 =====
+.icon_positions.json
+.running.json
+*.log
+preview*.png
+demo*.png
