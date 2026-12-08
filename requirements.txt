@@ -1,4 +1,18 @@
+# 图标风暴 ICONSTORM · 运行依赖（唯一事实来源）
+#
+# 安装：右键 tools\setup_runtime.ps1 → 用 PowerShell 运行
+#       手动：runtime\python\python.exe -m pip install -r requirements.txt
+#
+# 注意：opencv 必须用 contrib 版。mediapipe 1.3.0 的依赖项本身就是
+#       opencv-contrib-python，若另外装了 opencv-python，两者会争抢同一个
+#       cv2 模块导致 import 失败（这正是之前混装踩的坑）。
+#
+# 平台：Windows x64 + Python 3.12（便携版由 setup_runtime.ps1 自动下载）
+
+# ---- 基础（必需，缺了无法启动）----
 Pillow==13.0.0
 numpy==2.5.5
+
+# ---- 摄像头手势（mediapipe 自己也会拉 opencv-contrib-python）----
 opencv-contrib-python==5.1.0.95
 mediapipe==1.3.0
